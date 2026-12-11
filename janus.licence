@@ -1,12 +1,13 @@
 {
+  "algorithm": "Ed25519",
   "payload": {
     "issuer": "Lotus Communication Systems Inc.",
     "product": "Janus",
     "max_subscribers": 10,
     "max_enb": 2,
     "max_gnb": 2,
-    "issued": "2026-11-23T09:40:14.231816614Z",
-    "expires": "2027-11-23T09:40:14.231816614Z"
+    "issued": "2026-12-09T23:05:08.772099132Z",
+    "expires": "2027-03-09T23:05:08.772099132Z"
   },
-  "signature": "HkgQYvxtIeI9Q+xwhfgSvK5LZ3X1hwEd0JoKoOwc9wuP+iqMeLfJWDpi2i1JXxgQFy0wAQ9KJCuGgf4A9e9aDA=="
+  "signature": "NalzNRmqBnauUJQNDZaoOwpyli+FaI5hCWknWtvK97EfbOL80QdVqlPXeNh4oFSDC/cJHY7p0AkA4Dfx7ibZDQ=="
 }
