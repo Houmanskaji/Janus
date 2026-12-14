@@ -24,7 +24,7 @@ LotusCom Janus carries the full 5G service set: eMBB, URLLC, mMTC, network slici
 
 Download the demo package from the release assets:
 
-[LotusCom_Janus_version-10.0_2027_Demo_PDF.zip](https://github.com/Houmanskaji/Janus/raw/main/LotusCom_Janus_version-10.0_2027_Demo_PDF.zip)
+[LotusCom_Janus_version-10.0_2027_Demo_PDF.zip](https://github.com/Houmanskaji/Janus/releases/download/v10.0-2027-demo/LotusCom_Janus_version-10.0_2027_Demo_PDF.zip)
 
 The package contains the compiled LotusCom Janus daemon and guided installation wizard for Linux x86, a demo configuration, a limited demo license, software bill of materials files, and the product book, slides and document set in PDF form, including the NISR, the customer test document and the customer inception questionnaire.
 
